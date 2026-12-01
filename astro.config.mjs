@@ -7,7 +7,8 @@ export default defineConfig({
   site: 'https://cliimber.com',
   output: 'static',
   trailingSlash: 'always',
-  integrations: [react(), sitemap()],
+  // /regalo/bases/ lleva noindex: fuera del sitemap para no mandar señales contradictorias.
+  integrations: [react(), sitemap({ filter: (page) => !page.includes('/regalo/bases/') })],
   vite: {
     plugins: [tailwindcss()],
     build: {

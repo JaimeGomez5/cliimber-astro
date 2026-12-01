@@ -34,15 +34,15 @@ En octubre de 2026 hice 17 preguntas a ChatGPT, Gemini, Perplexity y Claude como
 
 Cómo saberlo: lee el título y el primer párrafo de tu página de inicio. Si no aparecen tu especialidad y tu ciudad, una IA tampoco las va a deducir.
 
-Qué hacer: una página por cada servicio importante (dermatología, nutrición, cirugía, exóticos, rehabilitación), con qué incluye, para qué casos y dónde lo ofreces. Una sola página que lo mezcla todo es difícil de citar.
+Qué hacer: una página por cada servicio importante (dermatología, nutrición, cirugía, exóticos, rehabilitación), con qué incluye, para qué casos y dónde lo ofreces. Una sola página que lo mezcla todo es difícil de citar. Tienes la lista completa en [qué debe tener la web de una clínica veterinaria](/blog/que-debe-tener-la-web-de-una-clinica-veterinaria/).
 
 ### 2. Una ficha de Google completa y con reseñas
 
-En mi prueba, las cuatro IAs recomendaron la ficha de Google (Google Business Profile) como primer paso para una clínica. Es la fuente más directa de horarios, dirección, categoría y opiniones.
+En mi prueba, las cuatro IAs recomendaron la ficha de Google (Google Business Profile) como primer paso para una clínica. Es la fuente más directa de horarios, dirección, categoría y opiniones. Cómo dejarla bien montada lo explico en [cómo aparecer en Google Maps con tu clínica veterinaria](/blog/como-aparecer-en-google-maps-clinica-veterinaria/).
 
 Cómo saberlo: revisa que la categoría principal sea la correcta, que los servicios estén dados de alta uno a uno, que los horarios estén al día y que las reseñas recientes tengan respuesta.
 
-Qué hacer: pide reseña a todos tus clientes después de la visita, no solo a los contentos (Google prohíbe pedirlas de forma selectiva), sin ofrecer nada a cambio, y responde a todas, también a las malas.
+Qué hacer: pide reseña a todos tus clientes después de la visita, no solo a los contentos (Google prohíbe pedirlas de forma selectiva), sin ofrecer nada a cambio, y responde a todas, también a las malas. El método completo está en [cómo conseguir más reseñas en Google para tu clínica veterinaria](/blog/como-conseguir-resenas-google-clinica-veterinaria/).
 
 ### 3. Precios o rangos publicados
 

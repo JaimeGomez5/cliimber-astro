@@ -73,7 +73,7 @@ No hace falta publicar una tarifa completa. Con un "desde" de la consulta genera
 
 #### 9. Reseñas y casos reales
 
-Reseñas de Google reales, con nombre, enlazadas a tu ficha, mejor que frases sueltas sin autor. Si tienes casos que puedes contar con permiso del dueño (sin datos clínicos sensibles), cuentan más que cualquier eslogan. Lo que resta confianza es una sección de "testimonios" que nadie puede comprobar. Para conseguir más reseñas sin saltarte las normas de Google, tienes el detalle en la guía de [cómo aparecer en Google Maps con tu clínica veterinaria](/blog/como-aparecer-en-google-maps-clinica-veterinaria/).
+Reseñas de Google reales, con nombre, enlazadas a tu ficha, mejor que frases sueltas sin autor. Si tienes casos que puedes contar con permiso del dueño (sin datos clínicos sensibles), cuentan más que cualquier eslogan. Lo que resta confianza es una sección de "testimonios" que nadie puede comprobar. Para conseguir más reseñas sin saltarte las normas de Google, tienes el método paso a paso en [cómo conseguir más reseñas en Google para tu clínica veterinaria](/blog/como-conseguir-resenas-google-clinica-veterinaria/), y para que la ficha salga en el mapa, la guía de [cómo aparecer en Google Maps con tu clínica veterinaria](/blog/como-aparecer-en-google-maps-clinica-veterinaria/).
 
 ### Técnica y Google
 
