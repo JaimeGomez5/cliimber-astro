@@ -79,7 +79,7 @@ Lo de pedirla solo a los contentos merece una aclaración, porque es la práctic
 
 **Responde a todas.** Google lo recomienda porque demuestra que valoras la opinión de tus clientes. A una mala, responde en frío, sin discutir y sin revelar datos clínicos del paciente: agradece, explica en una frase y ofrece hablarlo en privado.
 
-**¿Cuántas necesitas?** No hay un número mágico. Mira cuántas tienen las tres clínicas que salen hoy en el mapa en tu zona: ese es tu listón. Importa tanto la cantidad como que sean recientes.
+**¿Cuántas necesitas?** No hay un número mágico. Mira cuántas tienen las tres clínicas que salen hoy en el mapa en tu zona: ese es tu listón. Importa tanto la cantidad como que sean recientes. Tienes el proceso completo, con mensajes de ejemplo y qué hacer con las reseñas falsas, en [cómo conseguir más reseñas en Google para tu clínica veterinaria](/blog/como-conseguir-resenas-google-clinica-veterinaria/).
 
 ## Lo que cuenta fuera de la ficha
 

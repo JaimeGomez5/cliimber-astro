@@ -8,7 +8,7 @@ Lo que trabajo en el SEO local de una clínica:
 - **Reseñas pedidas como Google permite:** a todos los clientes por igual y sin nada a cambio.
 - **Menciones de tu zona:** protectoras, colegio, prensa local, profesionales que te derivan casos.
 
-Lo explico paso a paso en la guía [cómo aparecer en Google Maps con tu clínica veterinaria](/blog/como-aparecer-en-google-maps-clinica-veterinaria/).
+Lo explico paso a paso en la guía [cómo aparecer en Google Maps con tu clínica veterinaria](/blog/como-aparecer-en-google-maps-clinica-veterinaria/). Y cómo pedir reseñas sin saltarte las normas, en [cómo conseguir más reseñas en Google para tu clínica](/blog/como-conseguir-resenas-google-clinica-veterinaria/).
 
 ## Que las IAs puedan identificar y mencionar tu clínica
 
