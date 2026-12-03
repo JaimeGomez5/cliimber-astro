@@ -65,6 +65,8 @@ Precios sin IVA. El importe final se cierra por escrito, con el alcance, antes d
 
 Si combinas web de lanzamiento y SEO mensual, la planificación de palabras clave y la medición inicial van incluidas en la web. Los sistemas de derivación completos, los portales y las integraciones llevan presupuesto según alcance. Después no hay cuotas de plataforma: solo el dominio y, si la herramienta lo necesita, algún servicio externo como el envío de correos.
 
+Lo explico en detalle en [cuánto cuesta una página web para una clínica veterinaria](/blog/cuanto-cuesta-pagina-web-clinica-veterinaria/).
+
 ## Por qué trabajar conmigo
 
 - **Hablas siempre con la misma persona.** Trabajo solo, a propósito. No le explicas tu problema a un comercial para que se lo pase a un equipo técnico y vuelvas a explicarlo después: hablas conmigo de principio a fin.

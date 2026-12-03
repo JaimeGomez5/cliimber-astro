@@ -149,6 +149,6 @@ La LSSI, en su artículo 10, obliga a quien ejerce una profesión regulada a ind
 No es obligatorio. Pero un precio orientativo de los servicios más habituales ayuda al dueño a decidir y reduce las llamadas solo para preguntar. Basta con un "desde" y una explicación de qué puede hacerlo variar.
 
 **¿Sirve una web hecha con plantilla?**
-Sirve si cumple esta checklist. El problema de muchas plantillas no es la plantilla en sí, sino que quedan con textos genéricos, cargan lento y nadie las actualiza.
+Sirve si cumple esta checklist. El problema de muchas plantillas no es la plantilla en sí, sino que quedan con textos genéricos, cargan lento y nadie las actualiza. Si estás comparando opciones, tienes rangos y gastos anuales en [cuánto cuesta una página web para una clínica veterinaria](/blog/cuanto-cuesta-pagina-web-clinica-veterinaria/).
 
 En Cliimber, la web de lanzamiento para clínicas parte de 900 € (sin IVA) e incluye hasta 4 páginas pensadas para el móvil, la ficha de Google configurada, el SEO técnico de base, un formulario de contacto y la medición básica. Si quieres que revise la tuya con esta lista, el diagnóstico inicial es gratis: escríbeme a jaimegomez@cliimber.com. Tienes todo lo que hago para clínicas en [diseño web y marketing para clínicas veterinarias](/clinicas-veterinarias/).
