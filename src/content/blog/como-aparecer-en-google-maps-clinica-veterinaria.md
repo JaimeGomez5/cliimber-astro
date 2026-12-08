@@ -101,7 +101,7 @@ La ficha no vive sola. Google la cruza con el resto de lo que encuentra sobre ti
 
 1. **Rendimiento de la ficha:** en el panel de tu perfil de empresa verás llamadas, solicitudes de cómo llegar y clics a la web. Compáralo mes a mes, no semana a semana.
 2. **Search Console:** si la ficha enlaza a tu web, las visitas que llegan desde Google aparecen ahí.
-3. **Pregunta en recepción:** "¿cómo nos has conocido?". Es la medición más fiable que existe y no cuesta nada.
+3. **Pregunta en recepción:** "¿cómo nos has conocido?". Es la medición más fiable que existe y no cuesta nada. El resto de canales, de las reseñas a las derivaciones, los tienes en [cómo conseguir más clientes en una clínica veterinaria](/blog/como-conseguir-clientes-clinica-veterinaria/).
 
 ## Preguntas frecuentes
 
