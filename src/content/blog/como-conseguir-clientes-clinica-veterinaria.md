@@ -113,7 +113,7 @@ Lo que hace que te deriven no es una tarjeta en su mostrador, sino que derivarte
 3. **Devuelve información** al profesional que te deriva (con permiso del tutor) para que sepa que el caso llegó y se atendió.
 4. **Agradece cada derivación.** Un mensaje basta.
 
-Si recibes casos de otras clínicas, un formulario donde el veterinario que deriva rellena los datos y adjunta analíticas o imágenes evita llamadas para pedir lo que falta y casos que llegan a medias.
+Si recibes casos de otras clínicas, un formulario donde el veterinario que deriva rellena los datos y adjunta analíticas o imágenes evita llamadas para pedir lo que falta y casos que llegan a medias. Qué campos incluir y cómo recibir las pruebas, en [formulario de derivación veterinaria](/blog/formulario-derivacion-veterinaria/).
 
 ## ¿Sirven las redes sociales y el contenido para captar clientes?
 
