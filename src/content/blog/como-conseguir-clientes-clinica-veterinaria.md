@@ -119,7 +119,7 @@ Si recibes casos de otras clínicas, un formulario donde el veterinario que deri
 
 Sirven más para que te recuerden y te recomienden que para traer citas directas. Un tutor que ya te sigue y ve a tu equipo cada semana te elige con más facilidad cuando lo necesita, y te etiqueta cuando un vecino pregunta por un veterinario.
 
-Lo que mejor encaja en una clínica es contenido que responde dudas reales de la consulta, el equipo con nombre, el día a día sin dramatizar y avisos útiles para la zona. Una publicación constante cada semana suele rendir más que una campaña intensa que se abandona al mes. Y lo mismo en la web: una página que responde bien una pregunta frecuente puede seguir trayendo visitas desde Google durante mucho tiempo.
+Lo que mejor encaja en una clínica es contenido que responde dudas reales de la consulta, el equipo con nombre, el día a día sin dramatizar y avisos útiles para la zona. Una publicación constante cada semana suele rendir más que una campaña intensa que se abandona al mes. Y lo mismo en la web: una página que responde bien una pregunta frecuente puede seguir trayendo visitas desde Google durante mucho tiempo. Qué publicar y qué permisos pedir lo tienes en [Instagram para clínicas veterinarias](/blog/instagram-para-clinicas-veterinarias/).
 
 ## ¿Qué límites pone el código deontológico a la publicidad de una clínica?
 
