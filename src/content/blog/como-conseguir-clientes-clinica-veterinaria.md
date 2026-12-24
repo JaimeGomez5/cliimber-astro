@@ -164,6 +164,6 @@ Depende de tus márgenes y de tu zona. Antes de fijar una cifra, mide de dónde 
 Solo con consentimiento o, si ya son clientes, sobre servicios similares a los que contrataron y ofreciendo siempre la forma de darse de baja, según la LSSI y la AEPD.
 
 **¿Sirve Google Ads para una clínica veterinaria?**
-Puede servir para búsquedas concretas de tu zona, pero rinde mucho mejor si la ficha, la web y el teléfono ya funcionan. Empieza por ahí.
+Puede servir para búsquedas concretas de tu zona, pero rinde mucho mejor si la ficha, la web y el teléfono ya funcionan. Empieza por ahí. Cómo montarlo con poco dinero, en [Google Ads para una clínica veterinaria con poco presupuesto](/blog/google-ads-clinica-veterinaria-poco-presupuesto/).
 
 En Cliimber trabajo la parte digital de esta lista para clínicas: la ficha de Google, la web y herramientas como el sistema de derivación con archivos adjuntos que construí para [Laura Quintero](/casos/laura-quintero/), que hoy dice recibir "cada vez más derivaciones de clínicas y hospitales". El SEO local parte de 300 € al mes sin permanencia y la web de lanzamiento de 900 € (sin IVA); tienes el detalle en la página de [diseño web y marketing para clínicas veterinarias](/clinicas-veterinarias/). El diagnóstico inicial es gratis: escríbeme a jaimegomez@cliimber.com.
