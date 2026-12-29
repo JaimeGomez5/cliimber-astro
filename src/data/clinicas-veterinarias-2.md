@@ -22,6 +22,8 @@ Urgencias y teléfono visibles desde el móvil, cita online o un formulario cort
 
 Lo explico en detalle en [qué debe tener la web de una clínica veterinaria: checklist de 15 puntos](/blog/que-debe-tener-la-web-de-una-clinica-veterinaria/).
 
+Cómo mostrar las urgencias y la cita online lo explico en detalle en [qué debe verse primero en la web de tu clínica](/blog/urgencias-cita-online-web-clinica-veterinaria/).
+
 ## Herramientas que ordenan el trabajo diario
 
 Hay tareas que ningún programa de gestión resuelve bien. Ahí construyo herramientas pequeñas que se integran en tu web:

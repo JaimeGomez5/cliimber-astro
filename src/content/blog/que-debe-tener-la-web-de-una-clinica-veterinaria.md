@@ -43,7 +43,7 @@ En el móvil, el teléfono tiene que estar arriba y ser un enlace que abre la ll
 
 #### 2. Urgencias explicadas sin letra pequeña
 
-Si atiendes urgencias, di exactamente cuándo: "urgencias de lunes a sábado hasta las 22:00" es útil; "urgencias" a secas genera llamadas a las tres de la mañana a una clínica cerrada. Si no las atiendes, dilo también y, si tienes acuerdo con un hospital de referencia, indica cuál. Al dueño con prisa le ahorras tiempo y a tu recepción, llamadas.
+Si atiendes urgencias, di exactamente cuándo: "urgencias de lunes a sábado hasta las 22:00" es útil; "urgencias" a secas genera llamadas a las tres de la mañana a una clínica cerrada. Si no las atiendes, dilo también y, si tienes acuerdo con un hospital de referencia, indica cuál. Al dueño con prisa le ahorras tiempo y a tu recepción, llamadas. Qué texto poner según tu horario y cómo colocar el teléfono y la cita lo tienes en [urgencias y cita online en la web de tu clínica veterinaria](/blog/urgencias-cita-online-web-clinica-veterinaria/).
 
 #### 3. Horario al día y dirección con mapa
 
