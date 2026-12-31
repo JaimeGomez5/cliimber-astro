@@ -36,6 +36,8 @@ Las herramientas ordenan información. Las decisiones clínicas son siempre del 
 
 Lo explico en detalle en [qué datos pedir en un formulario de derivación veterinaria](/blog/formulario-derivacion-veterinaria/).
 
+Cómo ordenar el WhatsApp de la clínica lo explico en detalle en [WhatsApp Business para clínicas veterinarias](/blog/whatsapp-business-clinica-veterinaria/).
+
 ## Para qué clínicas es (y para cuáles no)
 
 - **Clínicas independientes** que quieren una web que explique sus servicios y capte en su zona, sin depender de una agencia grande.

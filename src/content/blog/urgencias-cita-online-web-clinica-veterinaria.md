@@ -71,7 +71,7 @@ Hay tres formas habituales de que un dueño pida cita sin llamar. Ninguna es mej
 
 La reserva online es la más cómoda para el dueño, pero solo si la agenda dice la verdad: una franja libre que luego no lo está acaba en una llamada de disculpa. Si tu programa de gestión veterinaria tiene módulo de cita online, suele ser la opción más sencilla, porque las citas entran directamente en la agenda que ya usa tu equipo.
 
-El formulario de solicitud encaja cuando la cita depende de algo que la web no sabe, como cuánto durará la consulta o qué veterinario debe verla. El dueño propone y tú confirmas, y el propio formulario dice cuándo contestarás ("te llamamos en menos de dos horas en horario de apertura").
+El formulario de solicitud encaja cuando la cita depende de algo que la web no sabe, como cuánto durará la consulta o qué veterinario debe verla. El dueño propone y tú confirmas, y el propio formulario dice cuándo contestarás ("te llamamos en menos de dos horas en horario de apertura"). Si eliges WhatsApp, tienes cómo organizarlo en [WhatsApp Business para clínicas veterinarias](/blog/whatsapp-business-clinica-veterinaria/).
 
 Y sea cual sea la opción, el botón tiene que llevar directamente a ella. "Contacta con nosotros" que abre una dirección de correo no es pedir cita.
 
