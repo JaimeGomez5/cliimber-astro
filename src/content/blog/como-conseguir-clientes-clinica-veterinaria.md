@@ -41,7 +41,7 @@ Con tres meses de respuestas sabrás qué canal te trae clientes y cuál solo te
 1. **Ficha de Google completa y al día.** Es lo primero que ve quien te busca en el móvil.
 2. **Reseñas pedidas a todos los clientes.** Influyen en la ficha y en la decisión del tutor.
 3. **Una web que facilite llamar o pedir cita.** Teléfono, urgencias y horario visibles sin buscar.
-4. **Responder rápido.** Teléfono, WhatsApp y formulario con un responsable claro.
+4. **Responder rápido.** Teléfono, [WhatsApp](/blog/whatsapp-business-clinica-veterinaria/) y formulario con un responsable claro.
 5. **Recordatorios a los clientes que ya tienes.** Vacunas, revisiones y desparasitaciones.
 6. **Relaciones con quien puede derivarte casos.** Profesionales del sector en tu zona.
 7. **Contenido que responde dudas reales.** En la web y en redes, con constancia.

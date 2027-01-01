@@ -59,7 +59,7 @@ Google tiene una opción oficial para esto en tu perfil de empresa. Según su ay
 2. Pulsa **Leer reseñas** y después **Conseguir más reseñas**.
 3. Copia el enlace con el icono de copiar o descarga el código QR (clic derecho y "Guardar imagen como").
 
-Ese enlace abre directamente la ventana para escribir la reseña de tu clínica. Úsalo en todos los sitios: el mismo enlace en el WhatsApp, en el correo y en el QR impreso. Google sugiere precisamente esos canales: recibos, correos de agradecimiento, el final de una conversación por chat y el QR impreso en el local.
+Ese enlace abre directamente la ventana para escribir la reseña de tu clínica. Úsalo en todos los sitios: el mismo enlace en el [WhatsApp](/blog/whatsapp-business-clinica-veterinaria/), en el correo y en el QR impreso. Google sugiere precisamente esos canales: recibos, correos de agradecimiento, el final de una conversación por chat y el QR impreso en el local.
 
 Un dato práctico: para dejar una reseña, el cliente necesita una cuenta de Google. Puede crearla con un correo que no sea Gmail, algo que conviene saber explicar en recepción. Cuantos menos pasos tenga que dar, mejor.
 

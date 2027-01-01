@@ -85,7 +85,7 @@ Lo de pedirla solo a los contentos merece una aclaración, porque es la práctic
 
 La ficha no vive sola. Google la cruza con el resto de lo que encuentra sobre ti.
 
-1. **Los mismos datos en todas partes.** Nombre, dirección, teléfono y horarios idénticos en la ficha, la web, Instagram, Facebook y cualquier directorio donde aparezcas.
+1. **Los mismos datos en todas partes.** Nombre, dirección, teléfono y horarios idénticos en la ficha, la web, [Instagram](/blog/instagram-para-clinicas-veterinarias/), Facebook y cualquier directorio donde aparezcas.
 2. **Una web que confirme lo que dice la ficha.** Si la ficha dice "dermatología" y tu web no tiene una página que hable de dermatología, la relevancia se queda a medias. Una página por especialidad importante ayuda. Tienes la lista completa en [qué debe tener la web de una clínica veterinaria](/blog/que-debe-tener-la-web-de-una-clinica-veterinaria/).
 3. **Enlaces y menciones de tu zona.** Google cuenta los enlaces de otras webs para la prominencia. Colaboraciones con protectoras, el colegio de veterinarios, prensa local o clínicas que te derivan casos son las menciones que más valen.
 
@@ -106,7 +106,7 @@ La ficha no vive sola. Google la cruza con el resto de lo que encuentra sobre ti
 ## Preguntas frecuentes
 
 **¿Se puede pagar para salir primero en Google Maps?**
-No en los resultados normales. Google dice que no hay forma de pedir ni de pagar una mejor posición local. Los anuncios existen, pero van marcados como tales y son otra cosa.
+No en los resultados normales. Google dice que no hay forma de pedir ni de pagar una mejor posición local. [Los anuncios](/blog/google-ads-clinica-veterinaria-poco-presupuesto/) existen, pero van marcados como tales y son otra cosa.
 
 **¿Cuántas reseñas necesita una clínica veterinaria?**
 No hay un número fijo. Toma como referencia las clínicas que salen hoy en el mapa de tu zona e intenta igualarlas en cantidad y, sobre todo, en reseñas recientes.
